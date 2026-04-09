@@ -1,0 +1,16 @@
+# Dependencias (esta es la carpeta más pesada, nunca se sube)
+node_modules/
+dist/
+build/
+
+# Variables de entorno (¡SECRETOS! Nunca subas tus API Keys aquí)
+.env
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code y OpenClaw
+.vscode/
+.openclaw/
